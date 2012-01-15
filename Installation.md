@@ -6,3 +6,5 @@ Follow these steps to install iScaffold on your system:
 * Open system\application\config\database.php and set up the database. You can pick any database you want. iScaffold will let you choose from all the databases available. 
 * Create an "output" directory in the root of your iScaffold installation and make it writable.
 * Point you browser to the installation directory and if all goes well, you should see a big green line, saying: “The output directory is writable, have fun using iScaffold”
+
+Proceed to the next step: [using the configurator](using-the-configurator)
