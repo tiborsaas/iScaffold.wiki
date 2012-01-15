@@ -6,6 +6,8 @@ Here is the file structure for iScaffold.
 | /system | The iScaffold system directory provided by CodeIgniter. |
 | /templates | The source code templates are here. |
 
+h2. /application
+
 The first group describes the source code generator part of the package, the @/application@ directory.
 
 | **Path** | **Role** | **Description** |
@@ -21,7 +23,9 @@ The first group describes the source code generator part of the package, the @/a
 | application/views/welcome_view.php | View | This is the welcome view that shows you the database picker |
 | application/views/configurator.php | View | The configurator gui with the accordion |
 
-The @/repo@ directory
+h2. /repo
+
+Asset files that will be copied in the generated project.
 
 | **Directory** | **Description** |
 | /ci_extension | This directory contains some files that merges with a default CodeIgniter package. The files are in the same structure as the CodeIgniter application directory. The advantage of this is that I can simply upgrade the CodeIgniter pagkage. |
@@ -29,7 +33,9 @@ The @/repo@ directory
 | /generator | Asset files for iScaffold's GUI. |
 | /iscaffold_assets | The administration area's asset files are here. |
 
-The @/templates@ directory. The @model_iscaffold.php@ model uses these templates to generate the final product. 
+h2. /templates
+
+The @model_iscaffold.php@ model uses these templates to generate the final product. 
 
 | **Path** | **Description** |
 | /controllers/controller.php | The template of the generated controllers. |
