@@ -6,7 +6,7 @@ After you set up everything correctly the only thing left to do is to push the '
 
 # Manual
 * [Installation](wiki/installation)
-* [Using the configurator](wiki/Using-the-configurator)
 * [Database design guide](wiki/database-design-guide)
+* [Using the configurator](wiki/Using-the-configurator)
 * [Widgets](wiki/Widgets)
 * [Source code template tags](wiki/Source-code-template-tags)
