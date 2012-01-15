@@ -6,6 +6,6 @@ After you set up everything correctly the only thing left to do is to push the '
 
 # Topics
 * [Installation](wiki/installation)
-* [Database design guide](database-design-guide)
-* [Widgets](Widgets)
-* [Source code template tags](Source-code-template-tags)
+* [Database design guide](wiki/database-design-guide)
+* [Widgets](wiki/Widgets)
+* [Source code template tags](wiki/Source-code-template-tags)
