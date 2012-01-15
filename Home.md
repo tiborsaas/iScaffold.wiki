@@ -5,7 +5,7 @@ The base of every iScaffold project is a properly designed database schema. iSca
 After you set up everything correctly the only thing left to do is to push the 'generate source code' button and in a few seconds a complete, ready to use CodeIgniter package is generated. 
 
 # Topics
-* [Installation](installation)
+* [Installation](/installation)
 * [Database design guide](database-design-guide)
 * [Widgets](Widgets)
 * [Source code template tags](Source-code-template-tags)
