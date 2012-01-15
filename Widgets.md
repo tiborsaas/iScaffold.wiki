@@ -1,4 +1,4 @@
-In the [configurator](wiki/Using-the-configurator) you can set the __Field type__ to a number of possible widgets. When you generate your source code iScaffold matches your table fields with the config table's settings. You can choose from the following options:
+In the [configurator](Using-the-configurator) you can set the __Field type__ to a number of possible widgets. When you generate your source code iScaffold matches your table fields with the config table's settings. You can choose from the following options:
 
 * **Default input**<br>
 Nothing special, an input element is generated with the name attribute of the matching field.
