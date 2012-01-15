@@ -1,10 +1,10 @@
 This is the most important part of the process, not just in iScaffold, but in many fileds of web development. iScaffold works by analyzing your database schema and creating the application based on that. Designing a good database is a challenging task and with iScaffold you can afford to spend more time on it.
 
 ## Validation
-By default a the generated form fields are required. Set any field to <code>NULL</code> if you want to skip validation.
+By default all the generated form fields are required. Set any field to <code>NULL</code> if you want to skip validation.
 
 ## Validation length
-Watch the fields length. Form validation will not accept more characters, than you set in your schema.
+Watch the field lengths. Form validation will not accept more characters, than you set in your schema.
 
 ## Table relationships
 iScaffold supports two types of common relationships: 
