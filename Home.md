@@ -13,3 +13,4 @@ After you set up everything correctly the only thing left to do is to push the '
 * [Testing your application](wiki/Testing-your-application)
 * [Source code template tags](wiki/Source-code-template-tags)
 * [List of assets](wiki/List-of-assets)
+* [File sructure](wiki/File-structure)
