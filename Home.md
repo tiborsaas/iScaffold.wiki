@@ -10,4 +10,5 @@ After you set up everything correctly the only thing left to do is to push the '
 * [Using the configurator](wiki/Using-the-configurator)
 * [Widgets](wiki/Widgets)
 * [Deploying your application](wiki/Deploying-your-application)
+* [Testing your application](wiki/Testing-your-application)
 * [Source code template tags](wiki/Source-code-template-tags)
