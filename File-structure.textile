@@ -1,0 +1,16 @@
+Here is a list of files comes with iScaffold.
+
+The first group describes the application generator part of the package. 
+
+| **Path** | **Role** | **Description** |
+| application/controllers/configurator.php | Controller | this file manages the configurator and database picking |
+| application/controllers/generate.php | Controller | generates the application |
+| application/models/conf_model.php | Model | This model handles the @sf_config@ table and parses you schema |
+| application/models/folder_model.php | Model | This model is being used to check whether the folders have the correct permissions |
+| application/models/form_factory.php | Model | While iterating through the config table, this model is being called |
+| application/models/idb.php | Model | Connects to the desired database instead of the @/config/database.php@ |
+| application/models/model_iscaffold.php | Model | The heart of iScaffold. A serious refactoring is needed though. |
+| application/models/uploader.php | Model | This probably will be removed :) |
+| application/helpers/dircopy_helper.php | Helper | Provides a recursive directory copy function |
+| application/views/welcome_view.php | View | This is the welcome view that shows you the database picker |
+| application/views/configurator.php | View | The configurator gui with the accordion |
