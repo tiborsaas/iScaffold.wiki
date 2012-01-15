@@ -12,3 +12,4 @@ After you set up everything correctly the only thing left to do is to push the '
 * [Deploying your application](wiki/Deploying-your-application)
 * [Testing your application](wiki/Testing-your-application)
 * [Source code template tags](wiki/Source-code-template-tags)
+* [List of assets](wiki/List-of-assets)
