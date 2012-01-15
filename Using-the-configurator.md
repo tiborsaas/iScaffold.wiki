@@ -14,4 +14,4 @@ If the _sf_config_ table exists then you have two options:
  * **Description** if you want to give your users a hint about the filed they are about to fill, then type it here. The description will appear on the administration area, under the input widget.
  * **Hide in listing** this is very simple. If you do not wish a certain table field to be appear in the list view, then you should check this. For example you probably don't want to list a blog's full description  where you list the blog posts. 
 
-Check out the [widgets description](wiki/Widgets). 
+As a next step, check out the [widgets description](Widgets). 
