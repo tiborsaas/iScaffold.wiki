@@ -1,1 +1,1 @@
-Hello world
+Here you will find the tags available in the source code templates.
