@@ -4,7 +4,7 @@ The purpose of iScaffold is to generate all the necessary source code and admini
 The base of every iScaffold project is a properly designed database schema. iScaffold analyzes and iterates over your schema to provide you a configurator for the database. In the configurator you can assign a widget (datepicker, checkbox, wysiwyg editor, file upload, dropdown menu of a related table, etc. ) with a table field and label them to make it human friendly from start. 
 After you set up everything correctly the only thing left to do is to push the 'generate source code' button and in a few seconds a complete, ready to use CodeIgniter package is generated. 
 
-# Topics
+# Manual
 * [Installation](wiki/installation)
 * [Database design guide](wiki/database-design-guide)
 * [Widgets](wiki/Widgets)
