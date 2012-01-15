@@ -7,4 +7,4 @@ Follow these steps to install iScaffold on your system:
 * Create an "output" directory in the root of your iScaffold installation and make it writable.
 * Point you browser to the installation directory and if all goes well, you should see a big green line, saying: “The output directory is writable, have fun using iScaffold”
 
-Proceed to the next step: [using the configurator](using-the-configurator)
+Proceed to the next step: [using the configurator](Using-the-configurator)
