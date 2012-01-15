@@ -1,6 +1,12 @@
-Here is a list of files comes with iScaffold.
+Here is the file structure for iScaffold.
 
-The first group describes the application generator part of the package. 
+| **Path** | **Description** |
+| /application | The iScaffold application directory. This generates the source code. |
+| /repo | Asset files that will be copied in the generated project. |
+| /system | The iScaffold system directory provided by CodeIgniter. |
+| /templates | The source code templates are here. |
+
+The first group describes the source code generator part of the package, the @/application@ directory.
 
 | **Path** | **Role** | **Description** |
 | application/controllers/configurator.php | Controller | this file manages the configurator and database picking |
@@ -14,3 +20,23 @@ The first group describes the application generator part of the package.
 | application/helpers/dircopy_helper.php | Helper | Provides a recursive directory copy function |
 | application/views/welcome_view.php | View | This is the welcome view that shows you the database picker |
 | application/views/configurator.php | View | The configurator gui with the accordion |
+
+The @/repo@ directory
+
+| **Directory** | **Description** |
+| /ci_extension | This directory contains some files that merges with a default CodeIgniter package. The files are in the same structure as the CodeIgniter application directory. The advantage of this is that I can simply upgrade the CodeIgniter pagkage. |
+| /codeigniter_package | A default CodeIgniter package. I only removed the default controller and view. |
+| /generator | Asset files for iScaffold's GUI. |
+| /iscaffold_assets | The administration area's asset files are here. |
+
+The @/templates@ directory. The @model_iscaffold.php@ model uses these templates to generate the final product. 
+
+| **Path** | **Description** |
+| /controllers/controller.php | The template of the generated controllers. |
+| /model/model.php | The template of the generated models. |
+| /model/uploader.php | A simple model to handle the file uploads. |
+| /view/form.tpl | A wrapper for all forms. &#37;FORM_FIELDS&#37; imports the form_base.tpl |
+| /view/form_base.tpl | The form's widgets are generated here. Consider it a big switch statement. |
+| /view/frame_admin.tpl | The administration area's frame template. All the views (listing, forms, login ) are included by Smarty. |
+| /view/list.tpl | The template of the generated listings. |
+| /view/show.tpl | Displays the contents of a record. |
