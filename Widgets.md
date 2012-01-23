@@ -15,7 +15,7 @@ A [jQuery UI plugin](http://jqueryui.com/demos/datepicker/) that helps you to pi
 * **Dropdown from enum data set** *<br>
 A 'select' html tag is generated with the available options of the enum set. 
 * **Dropdown from a related table** *<br>
-A 'select' html tag is generated with the actual values of an other table. This widget represents a one to one table relation. 
+A 'select' html tag is generated with the actual values of an other table. This widget represents a one to one table relation. Alternatively you can self join a table. For example you can have a <code>category</code> table where you select the field <code>parent_id</code> to be joined. 
 * **Checkboxes from a related table** *<br>
 Many checkboxes are generated from a related table. The checkbox's values are stored in a switch table. This widget represents a one to many table relation. 
 
