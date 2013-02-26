@@ -18,9 +18,10 @@ You are able to manage enum values in a HTML select list, so get use of this.
 
 **Checkboxes**
 
-If you want checkboxes on your application set the field to int(1)
+If you want checkboxes on your application set the field to int(1) and NULL at the same time, because probably you don't want to set it to be mandatory checked. 
 
 **File upload fields**
+
 For file upload support, set the field to varchar(36), because the file names are MD5 hashed. You can turn this off in the uploader model. 
 
 **Dates**
