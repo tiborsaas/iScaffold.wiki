@@ -1,3 +1,6 @@
+#Intro video
+(http://www.youtube.com/watch?v=5Us4uYrr0Lk), [Check it out here]
+
 The purpose of iScaffold is to generate all the necessary source code and administration area bootstrap to start actively develop a project. With all your [models]
 (http://codeigniter.com/user_guide/general/models.html), [views](http://codeigniter.com/user_guide/general/views.html), [controllers](http://codeigniter.com/user_guide/general/controllers.html) generated you can start focusing on real problems not on the recurring, boring tasks, like writing DB handling methods aka. [CRUD](http://en.wikipedia.org/wiki/Create,_read,_update_and_delete) functions or creating a nifty administration area. 
 
